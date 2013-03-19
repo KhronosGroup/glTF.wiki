@@ -1,8 +1,3 @@
-
-The JSON format is actually a hybrid format consisting of two files:
-- A JSON document describing the scene graph and its entities.
-- A separate binary blob containing all large data arrays (indices/vertices).
-
 To satisfy GL APIs constraints, the provided tool named COLLADA2JSON performs the following transformations:
 (Most of these are work in progress)
 - Unify index buffers with unique indices for all vertex attributes. (Known as "deindexing")
@@ -15,22 +10,7 @@ Using an external binary blob has several advantages:
 - The JSON format references the buffers as opaque typed arrays.
 - The binary format provides opportunities for better data compression.
 
-More details about the format in the [wiki](https://github.com/KhronosGroup/collada2json/wiki/WebGLTF)  
-
 Watch the GitHub issues tracker for updates on the status of these features.
-
-#### What's provided in this repository:
-
-- viewer: A sample WebGL viewer (Chrome canary recommanded) that loads and displays a model asynchronously (vertex and index buffers loaded progressivly).
-The example model contains thousands of independant meshes and buffers (to show progressive loading).
-- converter: Source code for COLLADA2JSON converter based on OpenCOLLADA
-- loaders: Loader utilities for 3rd party WebGL libraries. Currently contains a Three.js loader, with support planned for other popular WebGL frameworks.
-
-#### Workflow
-
-COLLADA2JSON provides a reliable toolchain based on OpenCOLLADA.
-Starting from exporter plugins in major authoring tools to COLLADA parsing when converting to JSON, 
-OpenCOLLADA is where all efforts to import/export COLLADA files are centralized.
 
 #### Common setup 
 ```
@@ -38,8 +18,6 @@ git clone https://github.com/KhronosGroup/glTF.git
 cd glTF
 git submodule update --init --recursive
 ```
-
-Start a web server in `glTF/webgl` which contains an `index.html` page linking to the demos.
 
 ## Converter build instructions
 
