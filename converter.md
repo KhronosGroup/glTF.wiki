@@ -1,3 +1,5 @@
+**converter is catching up with the SPEC evolving quickly. [issues](https://github.com/KhronosGroup/glTF/issues/).**  
+
 To satisfy GL APIs constraints, the provided tool named COLLADA2JSON performs the following transformations:
 (Most of these are work in progress)
 * Unify index buffers with unique indices for all vertex attributes. (Known as "deindexing")
