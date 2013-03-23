@@ -1,6 +1,6 @@
 **converter is catching up with the SPEC evolving quickly. [issues](https://github.com/KhronosGroup/glTF/issues/).**  
 
-To satisfy GL APIs constraints, the provided tool named COLLADA2JSON performs the following transformations:
+To satisfy GL APIs constraints, the provided tool named COLLADA2GLTF performs the following transformations:
 (Most of these are work in progress)
 * Unify index buffers with unique indices for all vertex attributes. (Known as "deindexing")
 * Split meshes into buffers that do not exceed 65535 indices to satisfy the WebGL's maximum index size of UNSIGNED_SHORT 
@@ -28,10 +28,10 @@ git submodule update --init --recursive
 ##### Windows
 
 * Install [CMake](http://cmake.org/cmake/resources/software.html)
-* `cd glTF/converter/dae2json`
+* `cd glTF/converter/collada2gltf`
 * `cmake CMakeLists.txt`
 
-open `COLLADA2JSON.sln` and build.
+open `COLLADA2GLTF.sln` and build.
 
 ##### Mac OSX
 
@@ -41,7 +41,7 @@ open `COLLADA2JSON.sln` and build.
  * brew install pkgconfig
  * brew install pcre
  * brew install libpng
-* `cd glTF/converter/dae2json`
+* `cd glTF/converter/collada2gltf`
 * `cmake -G Xcode`
 
-open `COLLADA2JSON.xcodeproj` and build, or if you installed xcode command line tools you can also build in the terminal: `xcodebuild -target collada2json`
+open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line tools you can also build in the terminal: `xcodebuild -target collada2gltf`
