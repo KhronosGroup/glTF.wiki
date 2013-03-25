@@ -31,7 +31,7 @@ git submodule update --init --recursive
 * `cd glTF/converter/collada2gltf`
 * `cmake CMakeLists.txt`
 
-open `COLLADA2GLTF.sln` and build.
+open `COLLADA2GLTF.sln` , select "COLLADA2GLTF" as startup project and build.
 
 ##### Mac OSX
 
