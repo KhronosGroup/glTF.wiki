@@ -18,9 +18,7 @@ Watch the GitHub issues tracker for updates on the status of these features.
 
 #### Common setup 
 ```
-git clone https://github.com/KhronosGroup/glTF.git
-cd glTF
-git submodule update --init --recursive
+git clone --recurse-submodules https://github.com/KhronosGroup/glTF.git
 ```
 
 ## Converter build instructions
