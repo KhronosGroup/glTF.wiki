@@ -9,11 +9,6 @@ To satisfy GL APIs constraints, the provided tool named COLLADA2GLTF performs th
 * [Flatten scenes](https://github.com/KhronosGroup/glTF/issues/20) TBD
 * [Interleave vertex attributes](https://github.com/KhronosGroup/glTF/issues/21) TBD
 
-Using an external binary blob has several advantages:
- 
-- The JSON format references the buffers as opaque typed arrays.
-- The binary format provides opportunities for better data compression.
-
 Watch the GitHub issues tracker for updates on the status of these features.
 
 #### Common setup 
