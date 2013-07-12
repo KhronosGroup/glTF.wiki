@@ -34,7 +34,7 @@ open `COLLADA2GLTF.sln` , select `COLLADA2GLTF` as startup project and build.
  * brew install pkgconfig
  * brew install pcre
  * brew install libpng
-* `cd glTF/converter/collada2gltf`
+* `cd glTF/converter/COLLADA2GLTF`
 * `cmake -G Xcode`
 
 open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line tools you can also build in the terminal: `xcodebuild -target collada2gltf`
