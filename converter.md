@@ -33,8 +33,14 @@ open `COLLADA2GLTF.sln` , select `COLLADA2GLTF` as startup project and build.
  * brew install cmake
  * brew install pkgconfig
  * brew install pcre
- * brew install libpng
+ * brew install libpng (*)
 * `cd glTF/converter/COLLADA2GLTF`
 * `cmake -G Xcode`
+
+> (*) it has been reported issues to find PNG package, work-around is to:
+> * download install from [libpng](http://www.libpng.org/pub/png/libpng.html)
+> * ./configure
+> * make check
+> * sudo make install
 
 open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line tools you can also build in the terminal: `xcodebuild -target collada2gltf`
