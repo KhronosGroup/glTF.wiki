@@ -24,7 +24,7 @@ git clone --recurse-submodules https://github.com/KhronosGroup/glTF.git
 * `cd glTF/converter/collada2gltf`
 * `cmake CMakeLists.txt`
 
-open `COLLADA2GLTF.sln` , select `COLLADA2GLTF` as startup project and build.
+open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
 
 ##### Mac OSX
 
