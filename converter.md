@@ -44,3 +44,8 @@ open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
 > * sudo make install
 
 open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line tools you can also build in the terminal: `xcodebuild -target collada2gltf`
+
+##### Linux
+
+> cmake 2.8.9+ required
+> Todo complete instructions
