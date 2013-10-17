@@ -48,4 +48,6 @@ open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line 
 ##### Linux
 
 > cmake 2.8.9+ required
-> Todo complete instructions
+
+* `cmake .`
+* `make`
