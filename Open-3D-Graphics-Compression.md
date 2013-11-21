@@ -5,7 +5,7 @@
 Open3DGC provides codecs for:
 * 3D meshes with multiple attributes (e.g., positions, normals, texture coordinates, animation weights and joint IDs).
 * Bone-based animations.
-* Morphing (coming soon)0
+* Morphing (coming soon).
 
 
 
