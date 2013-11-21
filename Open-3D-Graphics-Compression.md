@@ -10,7 +10,7 @@ Open3DGC provides codecs for:
 ## How efficient is it?
 Evaluated codecs
 * Gzip with default settings (level=6)
-* OpenCTM with default settings (
+* OpenCTM with default settings
 * Webgl-loader with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
 * Open3DGC with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
 
