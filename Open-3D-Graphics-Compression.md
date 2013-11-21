@@ -40,4 +40,6 @@ Evaluated codecs
 * [Mesh compression details](http://khaledmammou.com/AllPublications/casa2009.pdf)
 
 ## How to use Open3DGC in glTF?
+Try out [glTF viewer](http://khaledmammou.com/gltf-webgl-viewer/) with Open3DGC compression
+
 [![glTF Viewer](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/glTFViewer.jpg)](http://khaledmammou.com/gltf-webgl-viewer/)
