@@ -7,5 +7,12 @@ Open3DGC provides codecs for:
 * Bone-based animations.
 * Morphing (coming soon).
 
+## How efficient is it?
 
+### Evaluated codecs
+* Gzip (default  level=6)
+* OpenCTM (default settings)
+* Open3DGC and Webgl-loader
+Positions on 14 bits
+Normals and texCoords on 10 bits
 
