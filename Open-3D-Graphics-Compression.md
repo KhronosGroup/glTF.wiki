@@ -1,6 +1,10 @@
 ## What is Open3DGC?
 [Open3DGC](https://github.com/amd/rest3d/tree/master/server/o3dgc) is an open source library (MIT license), which provides an efficient implementation of MPEG 3D Graphics Codecs. Open3DGC encoders are implemented in C++ for fast server side or offline compression. Decoders are implemented in both javascript and C++ to target mobile and web applications.
 
+## Can I try Open3DGC?
+Decoding speed vary depending on the Web browser, the OS and the client machine settings. You can use the following links to try Open3DGC on your machine: [Duck](http://khaledmammou.com/o3dgc/index.php?model=duck.s3d), [Hand](http://khaledmammou.com/o3dgc/index.php?model=hand.s3d), [Ben](http://khaledmammou.com/o3dgc/index.php?model=ben.s3d, [Dance](http://khaledmammou.com/o3dgc/index.php?model=dance.s3d), [Dilo](http://khaledmammou.com/o3dgc/index.php?model=dilo.s3d), [Bunny](http://khaledmammou.com/o3dgc/index.php?model=bunny_normals.s3d), [Octopus](http://khaledmammou.com/o3dgc/index.php?model=octopus.s3d), [Troll](http://khaledmammou.com/o3dgc/index.php?model=troll.s3d), [Diable](http://khaledmammou.com/o3dgc/index.php?model=DIABLE_F.s3d)
+[![Screenshot](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/test.png)](http://khaledmammou.com/o3dgc/index.php?model=bunny_normals.s3d)
+
 ## What codecs are supported?
 Open3DGC provides codecs for:
 * 3D meshes with multiple attributes (e.g., positions, normals, texture coordinates, animation weights and joint IDs).
@@ -23,16 +27,3 @@ Evaluated codecs
 
 ## How fast is it?
 ![Javascript Decoding Speed](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/decoding_speed.png)
-
-## Can I try Open3DGC?
-Decoding speed vary depending on the Web browser, the OS and the client machine settings. You can use the following links to try Open3DGC on your machine:
-* [http://khaledmammou.com/o3dgc/index.php?model=duck.s3d](http://khaledmammou.com/o3dgc/index.php?model=duck.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=hand.s3d](http://khaledmammou.com/o3dgc/index.php?model=hand.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=ben.s3d](http://khaledmammou.com/o3dgc/index.php?model=ben.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=dance.s3d](http://khaledmammou.com/o3dgc/index.php?model=dance.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=dilo.s3d](http://khaledmammou.com/o3dgc/index.php?model=dilo.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=bunny_normals.s3d](http://khaledmammou.com/o3dgc/index.php?model=bunny_normals.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=octopus.s3d](http://khaledmammou.com/o3dgc/index.php?model=octopus.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=troll.s3d](http://khaledmammou.com/o3dgc/index.php?model=troll.s3d)
-* [http://khaledmammou.com/o3dgc/index.php?model=DIABLE_F.s3d](http://khaledmammou.com/o3dgc/index.php?model=DIABLE_F.s3d)
-[![Screenshot](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/test.png)](http://khaledmammou.com/o3dgc/index.php?model=bunny_normals.s3d)
