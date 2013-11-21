@@ -29,7 +29,11 @@ Evaluated codecs
 ![Compression efficiency evaluation](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/compression_perf.jpg)
 
 ## How fast is it?
+* Javascript decoding speed
+
 ![Javascript Decoding Speed](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/decoding_speed.jpg)
+* C++ encoding speed: 2525K triangles per second
+* C++ decoding speed: 3300K triangles per second 
 
 ## What algorithms are implemented in Open3DGC?
 * [Mesh compression overview](https://raw.github.com/wiki/KhronosGroup/glTF/pdfs/open3dgc/MeshCompression_Open3DGC3.pdf)
