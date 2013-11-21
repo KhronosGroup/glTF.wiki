@@ -19,3 +19,4 @@ Evaluated codecs
 * OpenCTM with default settings
 * Webgl-loader with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
 * Open3DGC with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
+![Compression efficiency evaluation](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/compression_perf.png)
