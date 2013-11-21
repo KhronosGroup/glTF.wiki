@@ -31,3 +31,6 @@ Evaluated codecs
 ## What algorithms are implemented in Open3DGC?
 * [Mesh compression overview](https://raw.github.com/wiki/KhronosGroup/glTF/pdfs/open3dgc/MeshCompression_Open3DGC3.pdf)
 * [Mesh compression details](http://khaledmammou.com/AllPublications/casa2009.pdf)
+
+## How to use Open3DGC in glTF?
+[![glTF Viewer](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/glTFViewer.png)](http://khaledmammou.com/gltf-webgl-viewer/)
