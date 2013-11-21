@@ -12,4 +12,4 @@ A [converter](https://github.com/KhronosGroup/glTF/wiki/converter) can be used t
 
 ## Compression
 
-The current glTF implementation leverages the Open 3D Graphics Compression ([Open3DGC](https://github.com/KhronosGroup/glTF/wiki/open3dgc))library to compress meshes and animations.
+The current glTF implementation leverages the Open 3D Graphics Compression ([Open3DGC](https://github.com/KhronosGroup/glTF/wiki/open3dgc)) library to compress meshes and animations.
