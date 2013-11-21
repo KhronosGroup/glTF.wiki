@@ -27,3 +27,8 @@ Evaluated codecs
 
 ## How fast is it?
 ![Javascript Decoding Speed](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/decoding_speed.png)
+
+## What algorithms are implemented in Open3DGC?
+* [Mesh compression overview](https://raw.github.com/wiki/KhronosGroup/glTF/pdfs/open3dgc/MeshCompression_Open3DGC3.pdf)
+* [Mesh compression details](http://khaledmammou.com/AllPublications/casa2009.pdf)
+* [Arithmetic encoding](http://www.cambridge.org/us/academic/subjects/engineering/communications-and-signal-processing/digital-signal-compression-principles-and-practice) 
