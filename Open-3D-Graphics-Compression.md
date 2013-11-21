@@ -12,9 +12,11 @@ Evaluation datasets
 * CAD models: meshes with a high number pf connected components and irregular sampling.
 * Scanned models: dense and almost uniformly sampled meshes.
 * MPEG data set: a wide variety of models (i.e., manifold, non-manifold, open/closed, arbitrary genus).
+![Evaluation dataset](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/testDataSet.png)
 
 Evaluated codecs
 * Gzip with default settings (level=6)
 * OpenCTM with default settings
 * Webgl-loader with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
 * Open3DGC with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
+![Compression efficiency evaluation](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/compression_perf.png)
