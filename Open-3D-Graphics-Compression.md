@@ -12,6 +12,7 @@ Evaluation datasets
 * CAD models: meshes with a high number pf connected components and irregular sampling.
 * Scanned models: dense and almost uniformly sampled meshes.
 * MPEG data set: a wide variety of models (i.e., manifold, non-manifold, open/closed, arbitrary genus).
+![Evaluation dataset](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/testDataSet.png)
 
 Evaluated codecs
 * Gzip with default settings (level=6)
