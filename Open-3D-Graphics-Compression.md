@@ -25,7 +25,6 @@ Evaluated codecs
 ![Javascript Decoding Speed](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/decoding_speed.png)
 
 ## Can I try Open3DGC?
-
 Decoding speed vary depending on the Web browser, the OS and the client machine settings. You can use the following links to try Open3DGC on your machine:
 * [http://khaledmammou.com/o3dgc/index.php?model=duck.s3d](http://khaledmammou.com/o3dgc/index.php?model=duck.s3d)
 * [http://khaledmammou.com/o3dgc/index.php?model=hand.s3d](http://khaledmammou.com/o3dgc/index.php?model=hand.s3d)
@@ -36,3 +35,4 @@ Decoding speed vary depending on the Web browser, the OS and the client machine 
 * [http://khaledmammou.com/o3dgc/index.php?model=octopus.s3d](http://khaledmammou.com/o3dgc/index.php?model=octopus.s3d)
 * [http://khaledmammou.com/o3dgc/index.php?model=troll.s3d](http://khaledmammou.com/o3dgc/index.php?model=troll.s3d)
 * [http://khaledmammou.com/o3dgc/index.php?model=DIABLE_F.s3d](http://khaledmammou.com/o3dgc/index.php?model=DIABLE_F.s3d)
+[![Screenshot](https://raw.github.com/wiki/KhronosGroup/glTF/imgs/open3dgc/test.png)](http://khaledmammou.com/o3dgc/index.php?model=bunny_normals.s3d)
