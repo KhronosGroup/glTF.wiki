@@ -8,9 +8,12 @@ Open3DGC provides codecs for:
 * Morphing (coming soon).
 
 ## How efficient is it?
+Evaluation datasets
+* CAD models: meshes with a high number pf connected components and irregular sampling.
+* Scanned models: dense and almost uniformly sampled meshes.
+* MPEG data set: a wide variety of models (i.e., manifold, non-manifold, open/closed, arbitrary genus).
 Evaluated codecs
 * Gzip with default settings (level=6)
 * OpenCTM with default settings
 * Webgl-loader with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
 * Open3DGC with 14 bits quantization for positions and 10 bits quantization for normals and texture coordinates
-
