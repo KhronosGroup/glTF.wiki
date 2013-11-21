@@ -10,3 +10,6 @@ _In particular, the definition of materials are in flux, and work on animations 
 
 A [converter](https://github.com/KhronosGroup/glTF/wiki/converter) can be used to produce glTF assets out of COLLADA.
 
+## Compression
+
+The current glTF implementation leverages the Open 3D Graphics Ccompression ([Open3DGC][converter](https://github.com/KhronosGroup/glTF/wiki/open3dgc) library to compress meshes and animations.
