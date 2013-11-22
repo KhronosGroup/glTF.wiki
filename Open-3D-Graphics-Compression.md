@@ -14,7 +14,7 @@ Open3DGC provides codecs for:
 
 ## How efficient is it?
 Evaluation datasets
-* CAD models: meshes with a high number pf connected components and irregular sampling.
+* CAD models: meshes with a high number of connected components and irregular sampling.
 * Scanned models: dense and almost uniformly sampled meshes.
 * MPEG data set: a wide variety of models (i.e., manifold, non-manifold, open/closed, arbitrary genus).
 
