@@ -29,7 +29,7 @@ open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
 ##### Mac OSX
 
 * some packages are required.They can be easily installed using a terminal with [brew](http://mxcl.github.com/homebrew/) type:
- * ruby <(curl -fsSkL raw.github.com/mxcl/homebrew/go)
+ * ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
  * brew install cmake
  * brew install pkgconfig
  * brew install pcre
