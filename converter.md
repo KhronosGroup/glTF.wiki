@@ -11,13 +11,12 @@ To satisfy GL APIs constraints, the provided tool named COLLADA2GLTF performs th
 
 Watch the GitHub issues tracker for updates on the status of these features.
 
-#### Common setup 
+## Converter build instructions
+
+#### Clone repository & submodules 
 ```
 git clone --recurse-submodules https://github.com/KhronosGroup/glTF.git
 ```
-
-## Converter build instructions
-
 ##### Windows
 
 * Install [CMake](http://cmake.org/cmake/resources/software.html)
