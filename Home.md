@@ -10,7 +10,7 @@ _In particular, the definition of materials are in flux, and work on animations 
 
 A [converter](https://github.com/KhronosGroup/glTF/wiki/converter) can be used to produce glTF assets out of COLLADA.
 
-You can also find binaries [builds](https://github.com/KhronosGroup/glTF/wiki/Converter-builds)
+You can also find binaries [builds](https://github.com/KhronosGroup/glTF/wiki/Converter-builds).
 
 ## Compression
 
