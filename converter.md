@@ -48,5 +48,22 @@ open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line 
 
 > cmake 2.8.9+ required
 
+* `cd glTF/converter/COLLADA2GLTF`
 * `cmake .`
 * `make`
+
+> Depending on your distribution you may have to install some libs.  
+> As an exemple, here are the dependencies reported by ldd on Unbuntu 12.04  
+> * linux-vdso.so.1 =>  (0x00007fffa81fe000)  
+> * libpng12.so.0 => /lib/x86_64-linux-gnu/libpng12.so.0 (0x00007f72580b7000)  
+> * librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007f7257eaf000)  
+> * libxml2.so.2 => /usr/lib/x86_64-linux-gnu/libxml2.so.2 (0x00007f7257b52000)  
+> * libpcre.so.3 => /lib/x86_64-linux-gnu/libpcre.so.3 (0x00007f7257915000)  
+> * libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f7257615000)  
+> * libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f7257318000)  
+> * libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f7257102000)  
+> * libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f7256d42000)  
+> * libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f7256b24000)  
+> * libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f725690d000)  
+> * libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f7256709000)  
+> * /lib64/ld-linux-x86-64.so.2 (0x00007f72582e7000)  
