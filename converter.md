@@ -1,4 +1,4 @@
-**converter is catching up with the SPEC evolving quickly. [issues](https://github.com/KhronosGroup/glTF/issues/).**  
+**Specification is catching up with the converter evolving quickly. [issues](https://github.com/KhronosGroup/glTF/issues/).**  
 
 To satisfy GL APIs constraints, the provided tool named COLLADA2GLTF performs the following transformations:
 (Most of these are work in progress)
