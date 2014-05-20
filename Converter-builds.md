@@ -1,6 +1,5 @@
-SHA1: 77abd641d1fb1105da6172f039e2007999a6c47d
+**V0.6**: *SHA1: 53bdd01c320c249c36ae9fbc439ae2cdee39acc8*
 
-* Mac OS X [here](http://collada.org/public_files/glTF/77abd641d1fb1105da6172f039e2007999a6c47d/collada2gltf)
+* Mac OS X [here](http://collada.org/public_files/glTF/53bdd01c320c249c36ae9fbc439ae2cdee39acc8/collada2gltf)
 * Windows [here]
-(http://collada.org/public_files/glTF/77abd641d1fb1105da6172f039e2007999a6c47d/collada2gltf.exe)
-* Linux **soon**
+(http://collada.org/public_files/glTF/53bdd01c320c249c36ae9fbc439ae2cdee39acc8/collada2gltf.exe)
