@@ -37,7 +37,7 @@ open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
 * `cmake -G Xcode`
 
 > (*) it has been reported issues to find PNG package, work-around is to:
-> * download install from [libpng](http://www.libpng.org/pub/png/libpng.html)
+> * download install from [libpng](http://www.libpng.org/pub/png/libpng.html) (get the *.tar.gz version)
 > * ./configure
 > * make check
 > * sudo make install
