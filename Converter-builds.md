@@ -13,4 +13,4 @@
 **V0.8**: *SHA1: 47c51b9482f82fc191951d38a2b019507418e1ed*
 
 * Mac OS X [here](http://collada.org/public_files/glTF/47c51b9482f82fc191951d38a2b019507418e1ed/collada2gltfosx.zip)
-* Windows *soon*
+* Windows [here](http://collada.org/public_files/glTF/47c51b9482f82fc191951d38a2b019507418e1ed/collada2gltf.zip)
