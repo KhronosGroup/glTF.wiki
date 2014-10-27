@@ -26,21 +26,20 @@ git clone --recurse-submodules https://github.com/KhronosGroup/glTF.git
 open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
 
 ##### Mac OSX
-
-* some packages are required.They can be easily installed using a terminal with [brew](http://mxcl.github.com/homebrew/) type:
- * ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
- * brew install cmake
- * brew install pkgconfig
- * brew install pcre
- * brew install libpng (*)
+* first you need to have installed Xcode, e.g. via App Store
+* some dependency packages are required. They can be easily installed using a terminal with [brew](http://mxcl.github.com/homebrew/):
+  * If you don't have brew already: `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+  * `brew install cmake pkgconfig pcre libpng` (*)
 * `cd glTF/converter/COLLADA2GLTF`
 * `cmake -G Xcode`
 
 > (*) it has been reported issues to find PNG package, work-around is to:
 > * download install from [libpng](http://www.libpng.org/pub/png/libpng.html) (get the *.tar.gz version)
-> * ./configure
-> * make check
-> * sudo make install
+> ```
+> ./configure
+> make check
+> sudo make install
+> ```
 
 open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line tools you can also build in the terminal: `xcodebuild -target collada2gltf`
 
