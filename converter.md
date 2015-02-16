@@ -20,7 +20,7 @@ git clone --recurse-submodules https://github.com/KhronosGroup/glTF.git
 ##### Windows
 
 * Install [CMake](http://cmake.org/cmake/resources/software.html)
-* `cd glTF/converter/collada2gltf`
+* `cd glTF/converter/COLLADA2GLTF`
 * `cmake CMakeLists.txt`
 
 open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
