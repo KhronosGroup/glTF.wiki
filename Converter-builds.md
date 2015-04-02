@@ -1,3 +1,7 @@
+**V0.8**: *SHA1: d0bbe4ce1ac0dea2efee7bb5a4d1b9e3345c3efe*
+
+* [Windows](https://collada.org/public_files/OpenCOLLADA/glTFConverter/d0bbe4ce1ac0dea2efee7bb5a4d1b9e3345c3efe/collada2gltfwin64.zip)
+
 **V0.8**: *SHA1: df4892809111a8c6dbff4fab6c386a24745d344e*
 
 * [Mac OS X](http://collada.org/public_files/glTF/df4892809111a8c6dbff4fab6c386a24745d344e/collada2gltfosx.zip)
