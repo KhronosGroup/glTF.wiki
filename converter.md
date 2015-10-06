@@ -69,3 +69,6 @@ As an example, for Unbuntu please check [this](http://askubuntu.com/questions/11
 > * libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f725690d000)  
 > * libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f7256709000)  
 > * /lib64/ld-linux-x86-64.so.2 (0x00007f72582e7000)  
+
+## Limitations
+See [Converter Limitations](converter-limitations)
