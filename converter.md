@@ -5,7 +5,7 @@ To satisfy GL APIs constraints, the provided tool named COLLADA2GLTF performs th
 * Unify index buffers with unique indices for all vertex attributes. (Known as "deindexing")
 * Split meshes into buffers that do not exceed 65535 indices to satisfy the WebGL's maximum index size of UNSIGNED_SHORT 
 * Generate default GLSL shaders from the COLLADA materials.
-* [Normalize the "Up" axis.](https://github.com/KhronosGroup/glTF/issues/22) TBD
+* Normalize the "Up" to always be the Y axis.
 * [Flatten scenes](https://github.com/KhronosGroup/glTF/issues/20) TBD
 * [Interleave vertex attributes](https://github.com/KhronosGroup/glTF/issues/21) TBD
 
