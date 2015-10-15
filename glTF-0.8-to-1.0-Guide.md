@@ -7,7 +7,7 @@ The following major changes were made between glTF 0.8 to 1.0:
 * `node.instanceSkin` was removed.  Its properties are now directly on `node`, [#255](https://github.com/KhronosGroup/glTF/issues/255)
 * `mesh.primitive.primitive` was renamed to `mesh.primitive.mode`, [#341](https://github.com/KhronosGroup/glTF/issues/341)
 * `mesh.primitive.indices` is now optional, [#60](https://github.com/KhronosGroup/glTF/issues/60)
-* `technique.parameter.source` we renamed to `technique.parameter.node` (this was in 0.8 schema, but not the converter), [#239](https://github.com/KhronosGroup/glTF/issues/239)
+* `technique.parameter.source` was renamed to `technique.parameter.node` (`node` was in 0.8 schema, but not the converter), [#239](https://github.com/KhronosGroup/glTF/issues/239)
 * `allExtensions` was renamed to `extensionsUsed`, [#404](https://github.com/KhronosGroup/glTF/issues/404)
 * `asset.profile` was changed from a string to an object with `api` and `version` string properties, [#325](https://github.com/KhronosGroup/glTF/issues/325)
 * The CESIUM_binary_glTF extension was replaced with KHR_binary_glTF, [#400](https://github.com/KhronosGroup/glTF/issues/400) and [#413](https://github.com/KhronosGroup/glTF/issues/413)
