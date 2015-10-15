@@ -1,5 +1,3 @@
-# glTF 0.8 to 1.0 Guide
-
 The following major changes were made between glTF 0.8 to 1.0:
 
 * `material` and `technique` were simplified, [#419](https://github.com/KhronosGroup/glTF/issues/419)
