@@ -1,4 +1,4 @@
-The following major changes were made between glTF 0.8 to 1.0:
+The following major changes were made between glTF 0.8 and 1.0:
 
 * `material` and `technique` were simplified, [#419](https://github.com/KhronosGroup/glTF/issues/419)
    * `technique.pass.details` was removed.  Use the KHR_materials_common extension, [#424](https://github.com/KhronosGroup/glTF/issues/424)
