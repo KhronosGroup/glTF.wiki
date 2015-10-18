@@ -1,40 +1,30 @@
-**Specification is catching up with the converter evolving quickly. [issues](https://github.com/KhronosGroup/glTF/issues/).**  
+COLLADA2GLTF is an open-source command-line tool written in C++ to converter COLLADA to glTF.
 
-To satisfy GL APIs constraints, the provided tool named COLLADA2GLTF performs the following transformations:
-(Most of these are work in progress)
-* Unify index buffers with unique indices for all vertex attributes. (Known as "deindexing")
-* Split meshes into buffers that do not exceed 65535 indices to satisfy the WebGL's maximum index size of UNSIGNED_SHORT 
-* Generate default GLSL shaders from the COLLADA materials.
-* Normalize the "Up" to always be the Y axis.
-* [Flatten scenes](https://github.com/KhronosGroup/glTF/issues/20) TBD
-* [Interleave vertex attributes](https://github.com/KhronosGroup/glTF/issues/21) TBD
+Download the a [binary](https://github.com/KhronosGroup/glTF/wiki/Converter-builds) or build it from source:
 
-Watch the GitHub issues tracker for updates on the status of these features.
-
-## Converter build instructions
-
-#### Clone repository & submodules 
+#### Clone the glTF repo
 ```
 git clone --recurse-submodules https://github.com/KhronosGroup/glTF.git
 ```
 ##### Windows
 
 * Install [CMake](http://cmake.org/cmake/resources/software.html)
-* `cd glTF/converter/COLLADA2GLTF`
+* `cd glTF/COLLADA2GLTF`
 * `cmake CMakeLists.txt`
 
 open `COLLADA2GLTF.sln` and build the default startup project, `ALL_BUILD`.
 
 ##### Mac OSX
-* first you need to have installed Xcode, e.g. via App Store
-* some dependency packages are required. They can be easily installed using a terminal with [brew](http://mxcl.github.com/homebrew/):
-  * If you don't have brew already: `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
+
+* Install Xcode
+* Install dependencies with [brew](http://mxcl.github.com/homebrew/):
+  * If you don't have brew: `ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"`
   * `brew install cmake pkgconfig pcre libpng` (*)
-* `cd glTF/converter/COLLADA2GLTF`
+* `cd glTF/COLLADA2GLTF`
 * `cmake -G Xcode`
 
-> (*) it has been reported issues to find PNG package, work-around is to:
-> * download install from [libpng](http://www.libpng.org/pub/png/libpng.html) (get the *.tar.gz version)
+> (*) if the PNG package is not found, the workaround is:
+> * Download the the *.tar.gz install from [libpng](http://www.libpng.org/pub/png/libpng.html)
 > ```
 > ./configure
 > make check
@@ -47,11 +37,12 @@ open `COLLADA2GLTF.xcodeproj` and build, or if you installed xcode command line 
 
 > cmake 2.8.9+ required
 
-* `cd glTF/converter/COLLADA2GLTF`
+* `cd glTF/COLLADA2GLTF`
 * `cmake .`
 * `make`
 
-Recent changes requires having C++11 enabled, thus GCC 4.7 must be installed.
+C++11 must be enabled, thus GCC 4.7 is required.
+
 As an example, for Unbuntu please check [this](http://askubuntu.com/questions/113291/how-do-i-install-gcc-4-7) and [this]( http://charette.no-ip.com:81/programming/2011-12-24_GCCv47/)
 
 > Depending on your distribution you may have to install some libs.  
@@ -71,4 +62,5 @@ As an example, for Unbuntu please check [this](http://askubuntu.com/questions/11
 > * /lib64/ld-linux-x86-64.so.2 (0x00007f72582e7000)  
 
 ## Limitations
+
 See [Converter Limitations](converter-limitations)
