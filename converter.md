@@ -1,5 +1,7 @@
 COLLADA2GLTF is an open-source command-line tool written in C++ to converter COLLADA to glTF.
 
+![](imgs/COLLADA2GLTF.png)
+
 Download the a [binary](https://github.com/KhronosGroup/glTF/wiki/Converter-builds) or build it from source:
 
 #### Clone the glTF repo
