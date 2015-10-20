@@ -2,7 +2,19 @@ COLLADA2GLTF is an open-source command-line tool written in C++ to converter COL
 
 ![](imgs/COLLADA2GLTF.png)
 
-Download the [binary](https://github.com/KhronosGroup/glTF/wiki/Converter-builds) or build it from source:
+To get started, download the binary or build from source.
+
+## Binaries
+
+#### v1.0-draft
+
+* [Windows](https://www.dropbox.com/s/2tp2gntdf3xsj7r/collada2gltf-v1.0-draft-win64.zip?dl=0)
+
+#### v0.8
+
+* [Windows](https://collada.org/public_files/OpenCOLLADA/glTFConverter/d0bbe4ce1ac0dea2efee7bb5a4d1b9e3345c3efe/collada2gltfwin64.zip)
+
+## Building from Source
 
 #### Clone the glTF repo
 ```
