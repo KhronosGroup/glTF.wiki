@@ -1,1 +1,1 @@
-Binaries are now [here](https://github.com/KhronosGroup/glTF/wiki/converter).
+Binaries are now [here](https://github.com/KhronosGroup/glTF/releases).
