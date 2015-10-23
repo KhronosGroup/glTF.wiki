@@ -5,7 +5,8 @@ COLLADA2GLTF is an open-source command-line tool written in C++ to converter COL
 To get started, download the binary or build from source.
 
 ## Binaries
-To download compiled binaries, checkout the [Releases page](https://github.com/KhronosGroup/glTF/releases).
+
+Download compiled binaries from the [Releases page](https://github.com/KhronosGroup/glTF/releases).
 
 ## Building from Source
 
