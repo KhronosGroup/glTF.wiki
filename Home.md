@@ -1,2 +1,1 @@
-* [COLLADA2GLTF](https://github.com/KhronosGroup/glTF/wiki/converter) - Command-line tool to converter COLLADA to glTF
 * Notes on [Open 3D Graphics Compression](https://github.com/KhronosGroup/glTF/wiki/Open-3D-Graphics-Compression) (Open3DGC)
