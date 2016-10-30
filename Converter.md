@@ -1,0 +1,1 @@
+Moved [here](https://github.com/KhronosGroup/COLLADA2GLTF/wiki).
